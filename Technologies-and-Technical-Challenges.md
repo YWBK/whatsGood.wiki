@@ -13,5 +13,7 @@
 - Passport-JWT
 - JSON Web Token
 - Validator
+- Git feature branching workflow
+- Trello KanBan project management 
 
 # Technical Challenges
