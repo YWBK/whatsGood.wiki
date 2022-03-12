@@ -1,0 +1,31 @@
+# Group Members
+- Katie Hang (KH)
+- Steven Wu (SW)
+- Ethan Gumin (EG)
+- Bill Kim (BK)
+
+# Work Breakdown
+
+## Day 1 (3/14/22)
+### KH
+### SW
+### EG
+### BK
+
+## Day 2 (3/15/22)
+### KH
+### SW
+### EG
+### BK
+
+## Day 3 (3/16/22)
+### KH
+### SW
+### EG
+### BK
+
+## Day 4 (3/17/22)
+### KH
+### SW
+### EG
+### BK
