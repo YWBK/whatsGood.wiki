@@ -13,6 +13,7 @@
 - Passport-JWT
 - JSON Web Token
 - Validator
+- Heroku
 - Git feature branching workflow
 - Trello KanBan project management 
 
