@@ -18,14 +18,20 @@
 - User auth frontend
 ### SW
 - User auth backend
+- Research / implement Google Books API
 ### EG
+- Login / Signup modals (excluding search bar)
 ### BK
+- TopNavBar component
+- SideNavBar component
 
 
 ## Day 2 (3/15/22)
 ### KH
+- ListShow component
 ### SW
 ### EG
+- UserPreferences component
 ### BK
 
 ## Day 3 (3/16/22)
@@ -36,6 +42,7 @@
 
 ## Day 4 (3/17/22)
 ### KH
+- Search, sort, filter feature
 ### SW
 ### EG
 ### BK
