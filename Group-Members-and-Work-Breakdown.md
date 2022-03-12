@@ -15,7 +15,9 @@
 
 ## Day 1 (3/14/22)
 ### KH
+- User auth frontend
 ### SW
+- User auth backend
 ### EG
 ### BK
 
