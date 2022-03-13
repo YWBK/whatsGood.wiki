@@ -1,1 +1,3 @@
 # Background and Overview
+
+Have you ever seen a movie, read a book, or watched a show that was highly rated, only to finish and think, _who rated that?_ Most people are much more likely to enjoy the recommendations of friends than those of Joe-Shmoe-reviewer on the internet. whatsGood will help you curate the content you consume by aggregating entertainment reviews from the people you trust. Users can create lists of their favorite content, follow their friends (and their lists), as well as rate anything that they read or watch. whatsGood: improving leisure.
