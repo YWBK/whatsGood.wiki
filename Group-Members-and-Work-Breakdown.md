@@ -5,12 +5,6 @@
 - Bill Kim (BK)
 
 # Work Breakdown
-## Setup (3/13/22)
-### KH
-### SW
-- Create database with basic express app
-### EG
-### BK
 
 ## Day 1 (3/14/22)
 ### KH
